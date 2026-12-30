@@ -6122,3 +6122,17 @@ button,input,select,textarea{font-family:"Cairo",sans-serif}
     padding:0 4px!important;
   }
 }
+
+/* Make overlay badges, text, and icons on product images semi-transparent */
+.product-image-area .product-image-zoom-icon,
+.product-image-area .wishlist-btn,
+.product-image-area .product-badge,
+.product-image-area .discount-badge,
+.product-image-area .product-tag,
+.product-card .product-image > span.product-image-zoom-icon{
+  background:rgba(255,255,255,0.45)!important;
+  backdrop-filter:blur(4px)!important;
+  -webkit-backdrop-filter:blur(4px)!important;
+  opacity:0.75!important;
+  border-color:rgba(255,255,255,0.4)!important;
+}
