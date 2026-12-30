@@ -83,7 +83,7 @@ const PRODUCT_PHOTO_GROUPS={
 const PRODUCT_PHOTO_MAP=Object.fromEntries(Object.entries(PRODUCT_PHOTO_GROUPS).flatMap(([group,data])=>data.ids.map((id,index)=>[id,[group,index]])));
 const PRODUCT_CATALOG_PHOTO_GROUPS={smart:{file:"products/smart-products-catalog-sprite.webp",cols:4,rows:3,ids:[39,40,41,42,43,44,45,46,47,48,49,50]}};
 const PRODUCT_CATALOG_PHOTO_MAP=Object.fromEntries(Object.entries(PRODUCT_CATALOG_PHOTO_GROUPS).flatMap(([group,data])=>data.ids.map((id,index)=>[id,[group,index]])));
-const PRODUCT_PHOTO_FILES={23:"hik-ds2ce16d0t-exipf.png",24:"hik-ds2ce76d0t-exipf.jpg",28:"hik-ds2cd1321g0-i.jpg",29:"hik-ds2cd1021g0-i.jpg",30:"hik-ds2cd1063g2-liu.jpg"};
+const PRODUCT_PHOTO_FILES={23:"hik-ds2ce16d0t-exipf.png",24:"hik-ds2ce76d0t-exipf.jpg",25:"hik-ds2ce16d0t-lpfs.jpg",28:"hik-ds2cd1321g0-i.jpg",29:"hik-ds2cd1021g0-i.jpg",30:"hik-ds2cd1063g2-liu.jpg"};
 const EXACT_CATALOG_PHOTO_IDS=new Set([1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,39,40,41,42,43,44,45,46,47,48,49,50]);
 const LIMITED_CAMERA_PHOTO_IDS=new Set([23,24,25,26,27,28,29,30,31,32]);
 function productPhotoFallback(p,cls="product-photo"){
