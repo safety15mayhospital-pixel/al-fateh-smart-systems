@@ -6151,3 +6151,41 @@ button,input,select,textarea{font-family:"Cairo",sans-serif}
   image-rendering:auto!important;
   filter:contrast(1.04) saturate(1.05)!important;
 }
+
+/* Overall visual polish: card elevation, hover states, and clean button fit */
+.product-card,
+.market-deals-grid > .product-card{
+  border:1px solid #e2ecf5!important;
+  border-radius:14px!important;
+  background:#ffffff!important;
+  box-shadow:0 4px 14px rgba(7,26,51,0.05)!important;
+  transition:transform 0.2s ease,box-shadow 0.2s ease,border-color 0.2s ease!important;
+  overflow:hidden!important;
+}
+.product-card:hover,
+.market-deals-grid > .product-card:hover{
+  transform:translateY(-3px)!important;
+  box-shadow:0 10px 24px rgba(7,26,51,0.10)!important;
+  border-color:#9dd9ee!important;
+}
+.product-actions{
+  gap:5px!important;
+  margin-top:auto!important;
+  padding-top:4px!important;
+}
+.product-actions .add-btn,
+.product-actions .whatsapp-buy-btn{
+  font-weight:700!important;
+  border-radius:8px!important;
+  letter-spacing:0!important;
+}
+.category-card,
+.solution-card{
+  border-radius:14px!important;
+  transition:transform 0.2s ease,box-shadow 0.2s ease!important;
+}
+.category-card:hover,
+.solution-card:hover{
+  transform:translateY(-3px)!important;
+  box-shadow:0 10px 24px rgba(7,26,51,0.09)!important;
+}
