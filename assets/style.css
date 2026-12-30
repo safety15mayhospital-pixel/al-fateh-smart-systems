@@ -6059,18 +6059,20 @@ button,input,select,textarea{font-family:"Cairo",sans-serif}
 .product-image-area,
 .market-deals-grid .product-image-area,
 .camera-product-card .product-image-area{
-  flex:0 0 150px!important;
-  height:150px!important;
-  min-height:150px!important;
-  max-height:150px!important;
+  flex:0 0 auto!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  aspect-ratio:1/1!important;
   background:#f7fbff!important;
-  padding:0!important;
+  padding:4px!important;
 }
 .product-image .product-photo-individual,
 .product-image .product-photo-limited-resolution{
   width:100%!important;
   height:100%!important;
-  object-fit:cover!important;
+  object-fit:contain!important;
   padding:0!important;
 }
 .product-actions .add-btn,
@@ -6095,11 +6097,12 @@ button,input,select,textarea{font-family:"Cairo",sans-serif}
   .product-image-area,
   .market-deals-grid .product-image-area,
   .camera-product-card .product-image-area{
-    flex:0 0 130px!important;
-    height:130px!important;
-    min-height:130px!important;
-    max-height:130px!important;
-    padding:0!important;
+    flex:0 0 auto!important;
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    aspect-ratio:1/1!important;
+    padding:4px!important;
   }
   .product-info,
   .market-deals-grid .product-info{
