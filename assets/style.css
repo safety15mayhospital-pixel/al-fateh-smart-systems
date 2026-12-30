@@ -2656,7 +2656,7 @@ footer>span{margin-inline-start:auto;font-size:10px}
   .product-detail-modal .pd-visual-column .detail-image-zoom{
     min-height:105px!important;
     max-height:110px!important;
-    padding:4px!important;
+    padding:0!important;
     border-radius:9px!important;
   }
   .product-detail-modal .pd-visual-column .detail-photo{
@@ -3401,7 +3401,14 @@ body{background:#f7f9fc;color:var(--mf-ink)}
   min-height:98px!important;
 }
 .market-deals-grid .product-info{
-  padding:6px!important;
+  padding:0!important;
+}
+.product-image .product-photo-individual,
+.product-image .product-photo-limited-resolution{
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  padding:0!important;
 }
 .market-category-card{
   height:118px!important;
@@ -6057,7 +6064,14 @@ button,input,select,textarea{font-family:"Cairo",sans-serif}
   min-height:150px!important;
   max-height:150px!important;
   background:#f7fbff!important;
-  padding:6px!important;
+  padding:0!important;
+}
+.product-image .product-photo-individual,
+.product-image .product-photo-limited-resolution{
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  padding:0!important;
 }
 .product-actions .add-btn,
 .product-actions .whatsapp-buy-btn{
@@ -6085,7 +6099,7 @@ button,input,select,textarea{font-family:"Cairo",sans-serif}
     height:130px!important;
     min-height:130px!important;
     max-height:130px!important;
-    padding:4px!important;
+    padding:0!important;
   }
   .product-info,
   .market-deals-grid .product-info{
