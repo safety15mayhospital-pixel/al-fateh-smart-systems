@@ -6046,3 +6046,65 @@ button,input,select,textarea{font-family:"Cairo",sans-serif}
 .product-actions .quote-request-btn,.quote-request-btn{min-height:38px;padding:8px 9px;border:1px solid #d7a64f!important;border-radius:9px;background:#fff!important;color:#805c1b!important;font:800 11px "Cairo",sans-serif;cursor:pointer}
 .product-actions .quote-request-btn:hover{background:#fff8e9!important;border-color:#b98528!important}
 .product-price-line .quote-price{display:inline-flex;padding:5px 9px;border:1px solid #e6d6b5;border-radius:8px;background:#fffaf0;color:#856529;font-size:10px;font-weight:800}
+
+
+/* Mobile product card clarity & compact sizing */
+.product-image-area,
+.market-deals-grid .product-image-area,
+.camera-product-card .product-image-area{
+  flex:0 0 110px!important;
+  height:110px!important;
+  min-height:110px!important;
+  max-height:110px!important;
+  background:#f7fbff!important;
+  padding:6px!important;
+}
+.product-actions .add-btn,
+.product-actions .whatsapp-buy-btn{
+  height:28px!important;
+  min-height:28px!important;
+  max-height:28px!important;
+  padding:0 6px!important;
+  font-size:10px!important;
+  line-height:28px!important;
+  white-space:nowrap!important;
+  overflow:hidden!important;
+  text-overflow:ellipsis!important;
+}
+@media(max-width:760px){
+  #productsGrid.products-grid,
+  .products-grid,
+  .market-deals-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:8px!important;
+  }
+  .product-image-area,
+  .market-deals-grid .product-image-area,
+  .camera-product-card .product-image-area{
+    flex:0 0 92px!important;
+    height:92px!important;
+    min-height:92px!important;
+    max-height:92px!important;
+    padding:4px!important;
+  }
+  .product-info,
+  .market-deals-grid .product-info{
+    padding:6px!important;
+    gap:3px!important;
+  }
+  .product-info h3{
+    font-size:11px!important;
+    line-height:1.35!important;
+    height:auto!important;
+    max-height:30px!important;
+  }
+  .product-actions .add-btn,
+  .product-actions .whatsapp-buy-btn{
+    height:26px!important;
+    min-height:26px!important;
+    max-height:26px!important;
+    font-size:9.5px!important;
+    line-height:26px!important;
+    padding:0 4px!important;
+  }
+}
