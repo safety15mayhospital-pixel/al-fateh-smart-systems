@@ -6139,3 +6139,15 @@ button,input,select,textarea{font-family:"Cairo",sans-serif}
   opacity:0.75!important;
   border-color:rgba(255,255,255,0.4)!important;
 }
+
+/* Prevent low-resolution product thumbnails from stretching/blurring */
+.product-image .product-photo-limited-resolution{
+  max-width:78%!important;
+  max-height:78%!important;
+  margin:auto!important;
+  filter:contrast(1.05) saturate(1.06)!important;
+}
+.product-image .product-photo-sprite{
+  image-rendering:auto!important;
+  filter:contrast(1.04) saturate(1.05)!important;
+}
