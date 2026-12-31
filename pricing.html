@@ -30,6 +30,16 @@
       line-height: 1.7;
       min-height: 100vh;
     }
+    .nav-bar { position: sticky; top: 0; z-index: 50; background: rgba(7, 19, 41, 0.9); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(56, 189, 248, 0.18); padding: 12px 16px; }
+    .nav-in { max-width: 1120px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .nav-brand { font-size: 18px; font-weight: 900; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .nav-brand span { color: var(--cyan); }
+    .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: #cbd5e1; text-decoration: none; font-size: 13.5px; font-weight: 700; transition: color .15s; }
+    .nav-links a:hover { color: var(--cyan); }
+    .nav-cta { background: linear-gradient(135deg, #10b981, #059669); color: #fff !important; padding: 8px 16px; border-radius: 999px; font-size: 13px !important; }
+    .sectors { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 40px; }
+    .sector-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(56,189,248,0.2); border-radius: 16px; padding: 16px 12px; text-align: center; font-weight: 800; font-size: 14px; color: #e2e8f0; }
     .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 16px 64px; }
     .hero { text-align: center; margin-bottom: 40px; }
     .pill {
@@ -138,6 +148,18 @@
   </style>
 </head>
 <body>
+  <nav class="nav-bar">
+    <div class="nav-in">
+      <a href="#" class="nav-brand"><span>الفتح سمارت</span> | للأنظمة الذكية</a>
+      <div class="nav-links">
+        <a href="#sectors">القطاعات</a>
+        <a href="#packages">الباقات والأسعار</a>
+        <a href="#compare">المقارنة</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="https://wa.me/201011050361" target="_blank" rel="noopener" class="nav-cta">💬 تواصل معنا</a>
+      </div>
+    </div>
+  </nav>
   <div class="wrap">
     <header class="hero">
       <div class="pill">شركة الفتح للأنظمة الذكية — Al-Fateh Smart Systems</div>
@@ -145,7 +167,16 @@
       <p>نظام الكاشير والإدارة المتكامل للمحلات، الشركات، المخازن، الصيدليات، والمطاعم — سريع، مرن، سهل الاستخدام، وقابل للتعديل.</p>
     </header>
 
-    <section class="grid">
+    <section id="sectors" class="sectors">
+      <div class="sector-card">🏥 العيادات والمراكز الطبية</div>
+      <div class="sector-card">💊 الصيدليات</div>
+      <div class="sector-card">🏢 الشركات والمخازن</div>
+      <div class="sector-card">🏭 المصانع</div>
+      <div class="sector-card">🍽️ المطاعم والكافيهات</div>
+      <div class="sector-card">🛒 المحلات التجارية</div>
+    </section>
+
+    <section id="packages" class="grid">
       <!-- الإصدار الأول -->
       <div class="card">
         <div>
@@ -203,7 +234,7 @@
       <div class="trust-item">🔄 إمكانية الترقية لاحقاً بدفع الفرق فقط</div>
     </section>
 
-    <section class="tbl-card">
+    <section id="compare" class="tbl-card">
       <h2>مقارنة تفصيلية بين الإصدارين</h2>
       <div style="text-align:center;font-size:12px;color:#94a3b8;margin-bottom:8px;">← اسحب الجدول لليسار للمقارنة على الموبايل →</div>
       <table>
@@ -227,7 +258,7 @@
       </table>
     </section>
 
-    <section class="faq">
+    <section id="faq" class="faq">
       <h2 style="text-align:center;font-size:20px;font-weight:900;margin-bottom:6px;">أسئلة شائعة</h2>
       <details><summary>هل البرنامج يعمل بدون إنترنت؟</summary><p>نعم، البرنامج يعمل محلياً بالكامل على جهازك بسرعة فائقة، والإنترنت مطلوب فقط للمزامنة السحابية أو المتابعة من الموبايل.</p></details>
       <details><summary>هل توجد أي اشتراكات شهرية أو سنوية؟</summary><p>لا، الترخيص دائم مدى الحياة بدون أي رسوم شهرية إجبارية.</p></details>
