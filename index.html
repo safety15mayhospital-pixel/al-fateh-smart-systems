@@ -66,8 +66,8 @@
     }
     .hero p { color: var(--muted); font-size: 15px; max-width: 680px; margin: 0 auto; }
 
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: stretch; margin-bottom: 42px; }
-    @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } .card.pro { order: -1; margin-top: 12px; } }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; margin-bottom: 42px; }
+    @media (max-width: 960px) { .grid { grid-template-columns: 1fr; } .card.pro { order: -1; margin-top: 12px; } }
 
     .card {
       background: var(--card);
@@ -220,6 +220,30 @@
         <a class="cta cta-basic" href="https://wa.me/201011050361?text=أهلاً، أرغب في حجز الإصدار الأول (3000 ج.م) من برنامج الفتح سمارت" target="_blank" rel="noopener">💬 اطلب الإصدار الأول الآن</a>
       </div>
 
+      <!-- الإصدار الوسط (المتقدم) -->
+      <div class="card">
+        <div>
+          <div class="card-title">الإصدار المتقدم (الوسط)</div>
+          <div class="card-sub">مناسب للمتاجر المتوسطة (بدون ميزات السحابة والموبايل)</div>
+          <div class="price-box">
+            <span class="price">7,500</span>
+            <span class="currency">ج.م (ترخيص دائم)</span>
+          </div>
+          <ul class="features">
+            <li><span class="ico-ok">✓</span> جميع مميزات الإصدار الأول بالكامل</li>
+            <li><span class="ico-ok">✓</span> فتح أكثر من فاتورة في وقت واحد</li>
+            <li><span class="ico-ok">✓</span> استيراد الأصناف من ملفات Excel / CSV</li>
+            <li><span class="ico-ok">✓</span> تعدد المخازن والتحويل بينها</li>
+            <li><span class="ico-ok">✓</span> متابعة الشيكات والحد الائتماني للعملاء</li>
+            <li class="off"><span class="ico-no">✕</span> تخصيص شكل الفاتورة واللوجو والقوالب</li>
+            <li class="off"><span class="ico-no">✕</span> العمل عن بُعد وشاشة متابعة الموبايل</li>
+            <li class="off"><span class="ico-no">✕</span> النسخ الاحتياطي السحابي (Google Drive)</li>
+            <li class="off"><span class="ico-no">✕</span> تحديثات تلقائية بضغطة واحدة</li>
+          </ul>
+        </div>
+        <a class="cta cta-basic" href="https://wa.me/201011050361?text=أهلاً، أرغب في حجز الإصدار المتقدم الوسط (7500 ج.م) من برنامج الفتح سمارت" target="_blank" rel="noopener">💬 اطلب الإصدار المتقدم الآن</a>
+      </div>
+
       <!-- الإصدار الكامل -->
       <div class="card pro">
         <div class="ribbon">الأكثر مبيعاً — موصى به للشركات</div>
@@ -283,18 +307,19 @@
           <tr>
             <th>الميزة</th>
             <th>الإصدار الأول (3,000 ج.م)</th>
-            <th>الإصدار الكامل (15,000 ج.م)</th>
+            <th>الإصدار المتقدم (7,500 ج.م)</th>
+            <th>الإصدار الكامل البرو (15,000 ج.م)</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>الكاشير والمبيعات والباركود</td><td>✓ متاح</td><td>✓ متاح + بحث سريع جانبي</td></tr>
-          <tr><td>تعدد الفواتير المفتوحة في نفس الوقت</td><td>✕ غير متاح</td><td>✓ غير محدود</td></tr>
-          <tr><td>استيراد من Excel بأي ترتيب أعمدة</td><td>✕ غير متاح</td><td>✓ متاح</td></tr>
-          <tr><td>تعدد المخازن والتحويل بينها</td><td>مخزن واحد</td><td>✓ مخازن متعددة</td></tr>
-          <tr><td>الخزن والبنوك والشيكات والحد الائتماني</td><td>أساسي</td><td>✓ متكامل</td></tr>
-          <tr><td>تغيير شكل الفاتورة واللوجو والقوالب</td><td>ثابت</td><td>✓ قابل للتعديل والتصدير</td></tr>
-          <tr><td>العمل عن بُعد وتقارير الموبايل</td><td>✕ محلي فقط</td><td>✓ أونلاين + شاشة موبايل</td></tr>
-          <tr><td>النسخ الاحتياطي السحابي (Google Drive)</td><td>✕ غير متاح</td><td>✓ متاح <small style="color:#fbbf24;">(اشتراك شهري 1000 ج.م)</small></td></tr>
+          <tr><td>الكاشير والمبيعات والباركود</td><td>✓ متاح</td><td>✓ متاح</td><td>✓ متاح + بحث سريع جانبي</td></tr>
+          <tr><td>تعدد الفواتير المفتوحة في نفس الوقت</td><td>✕ غير متاح</td><td>✓ متاح</td><td>✓ غير محدود</td></tr>
+          <tr><td>استيراد من Excel بأي ترتيب أعمدة</td><td>✕ غير متاح</td><td>✓ متاح</td><td>✓ متاح</td></tr>
+          <tr><td>تعدد المخازن والتحويل بينها</td><td>مخزن واحد</td><td>✓ مخازن متعددة</td><td>✓ مخازن متعددة</td></tr>
+          <tr><td>الخزن والبنوك والشيكات والحد الائتماني</td><td>أساسي</td><td>✓ متاح</td><td>✓ متكامل</td></tr>
+          <tr><td>تغيير شكل الفاتورة واللوجو والقوالب</td><td>ثابت</td><td>ثابت</td><td>✓ قابل للتعديل والتصدير</td></tr>
+          <tr><td>العمل عن بُعد وتقارير الموبايل</td><td>✕ محلي فقط</td><td>✕ محلي فقط</td><td>✓ أونلاين + شاشة موبايل</td></tr>
+          <tr><td>النسخ الاحتياطي السحابي (Google Drive)</td><td>✕ غير متاح</td><td>✕ غير متاح</td><td>✓ متاح <small style="color:#fbbf24;">(اشتراك شهري 1000 ج.م)</small></td></tr>
         </tbody>
       </table>
     </section>
