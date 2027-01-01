@@ -50,19 +50,6 @@
       transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .sector-card:hover { transform: translateY(-3px); border-color: var(--cyan); box-shadow: 0 10px 25px rgba(56, 189, 248, 0.15); }
-    .store-sec { margin-bottom: 42px; }
-    .store-tabs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
-    .store-tab { background: rgba(255,255,255,0.05); border: 1px solid var(--border); color: #cbd5e1; padding: 8px 16px; border-radius: 999px; font-size: 13px; font-weight: 800; cursor: pointer; transition: .15s; }
-    .store-tab.active, .store-tab:hover { background: var(--cyan); color: #040b1a; border-color: var(--cyan); }
-    .store-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
-    .prod-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; transition: transform .2s, border-color .2s; }
-    .prod-card:hover { transform: translateY(-3px); border-color: var(--emerald); }
-    .prod-img { height: 120px; border-radius: 12px; background: rgba(255,255,255,0.04); display: grid; place-items: center; font-size: 46px; }
-    .prod-cat { font-size: 11px; color: var(--cyan); font-weight: 800; }
-    .prod-title { font-size: 15px; font-weight: 900; color: #fff; }
-    .prod-desc { font-size: 12px; color: var(--muted); }
-    .prod-price { font-size: 20px; font-weight: 900; color: #34d399; }
-    .prod-btn { display: block; text-align: center; padding: 9px 12px; border-radius: 10px; background: #059669; color: #fff; font-size: 13px; font-weight: 800; text-decoration: none; }
     .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 16px 64px; }
     .hero { text-align: center; margin-bottom: 40px; }
     .pill {
@@ -179,7 +166,7 @@
     <div class="nav-in">
       <a href="#" class="nav-brand"><span>الفتح سمارت</span> | للأنظمة الذكية</a>
       <div class="nav-links">
-        <a href="#store">🛒 المتجر</a>
+        <a href="#packages">🛒 المتجر</a>
         <a href="#sectors">القطاعات</a>
         <a href="#packages">الباقات والأسعار</a>
         <a href="#compare">المقارنة</a>
@@ -209,44 +196,6 @@
       <div class="sector-card">🏭 المصانع</div>
       <div class="sector-card">🍽️ المطاعم والكافيهات</div>
       <div class="sector-card">🛒 المحلات التجارية</div>
-    </section>
-
-    <section id="store" class="store-sec">
-      <h2 style="text-align:center;font-size:24px;font-weight:900;margin-bottom:8px;">🛒 متجر الفتح سمارت (أجهزة كاشير وأنظمة)</h2>
-      <p style="text-align:center;color:var(--muted);font-size:13.5px;margin-bottom:18px;">أجهزة كاشير استيراد خارج بحالة الزيرو + طابعات ريسيت وباركود + أنظمة الفتح سمارت</p>
-      <div class="store-tabs" id="storeTabs">
-        <button type="button" class="store-tab active" onclick="filterStore('all', this)">الكل</button>
-        <button type="button" class="store-tab" onclick="filterStore('pos', this)">أجهزة كاشير وكمبيوتر</button>
-        <button type="button" class="store-tab" onclick="filterStore('printers', this)">طابعات وباركود</button>
-        <button type="button" class="store-tab" onclick="filterStore('software', this)">أنظمة وبرامج</button>
-      </div>
-      <div class="store-grid" id="storeGrid">
-        <div class="prod-card" data-cat="pos">
-          <div><div class="prod-img">🖥️</div><div class="prod-cat">أجهزة استيراد خارج</div><div class="prod-title">جهاز كاشير استيراد Core i5</div><div class="prod-desc">رام 8 جيجا • هارد SSD 256 • شاشة 19 بوصة بحالة الزيرو</div></div>
-          <div><div class="prod-price">6,500 ج.م</div><a class="prod-btn" href="https://wa.me/201011050361?text=أرغب%20في%20طلب%20جهاز%20كاشير%20استيراد%20Core%20i5" target="_blank" rel="noopener">اطلب عبر واتساب</a></div>
-        </div>
-        <div class="prod-card" data-cat="printers">
-          <div><div class="prod-img">🧾</div><div class="prod-cat">طابعات ريسيت</div><div class="prod-title">طابعة فواتير حرارية 80mm</div><div class="prod-desc">قص تلقائي • USB + LAN • سرعة طباعة عالية</div></div>
-          <div><div class="prod-price">2,400 ج.م</div><a class="prod-btn" href="https://wa.me/201011050361?text=أرغب%20في%20طلب%20طابعة%20فواتير%20حرارية%2080mm" target="_blank" rel="noopener">اطلب عبر واتساب</a></div>
-        </div>
-        <div class="prod-card" data-cat="printers">
-          <div><div class="prod-img">🔫</div><div class="prod-cat">قارئ باركود</div><div class="prod-title">سكانر باركود ليزر 1D/2D</div><div class="prod-desc">قراءة سريعة لجميع أنواع الباركود والـ QR</div></div>
-          <div><div class="prod-price">1,150 ج.م</div><a class="prod-btn" href="https://wa.me/201011050361?text=أرغب%20في%20طلب%20سكانر%20باركود%20ليزر" target="_blank" rel="noopener">اطلب عبر واتساب</a></div>
-        </div>
-        <div class="prod-card" data-cat="software">
-          <div><div class="prod-img">💎</div><div class="prod-cat">أنظمة الفتح سمارت</div><div class="prod-title">باقة الكاشير المتكاملة (برنامج + جهاز + طابعة + سكانر)</div><div class="prod-desc">جاهز للتشغيل الفوري مع التدريب والتركيب</div></div>
-          <div><div class="prod-price">اتصل للسعر</div><a class="prod-btn" href="https://wa.me/201011050361?text=أرغب%20في%20معرفة%20سعر%20باقة%20الكاشير%20المتكاملة" target="_blank" rel="noopener">استفسر واتساب</a></div>
-        </div>
-      </div>
-      <script>
-        function filterStore(cat, btn) {
-          document.querySelectorAll('#storeTabs .store-tab').forEach(b => b.classList.remove('active'));
-          if (btn) btn.classList.add('active');
-          document.querySelectorAll('#storeGrid .prod-card').forEach(c => {
-            c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none';
-          });
-        }
-      </script>
     </section>
 
     <section id="packages" class="grid">
