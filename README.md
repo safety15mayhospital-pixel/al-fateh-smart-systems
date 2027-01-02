@@ -1,6 +1,6 @@
 # موقع شركة الفتح للأنظمة الذكية
 
-الموقع الرسمي: https://s01126331399-cpu.github.io/al-fateh-smart-systems/
+الموقع الرسمي: https://safety15mayhospital-pixel.github.io/al-fateh-smart-systems/
 
 ## بنية المشروع
 
